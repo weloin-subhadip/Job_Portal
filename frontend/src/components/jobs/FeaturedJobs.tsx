@@ -1,19 +1,6 @@
 import React from "react";
+import type { JobData } from "../../types/job";
 import JobCard from "./JobCard";
-
-export interface JobData {
-  id: number;
-  title: string;
-  company: string;
-  logo: string;
-  location: string;
-  salary: string;
-  type: string;
-  experience: string;
-  description: string;
-  postedAt: string;
-  category: string;
-}
 
 export const jobs: JobData[] = [
   {

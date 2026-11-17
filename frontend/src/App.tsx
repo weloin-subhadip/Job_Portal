@@ -1,26 +1,16 @@
-import React from "react";
-// import Practice from './Practice';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home/Home";
 import Navbar from "./components/layout/Navbar";
-import HeroSection from "./components/layout/HeroSection";
-import FeaturedJobs from "./components/jobs/FeaturedJobs";
-import PopularCategories from "./components/jobs/popularCategories";
-import HowItWork from "./components/common/HowItWork";
 
-
-export const App = () => {
+const App = () => {
   return (
-    <>
-      {/* <Practice /> */}
+    <BrowserRouter>
       <Navbar />
-      <HeroSection
-        title="Find Your Dream Job"
-        subTitle="Discover thousands of opportunities and build your career."
-      />
-      <FeaturedJobs />
-      <PopularCategories />
-      <HowItWork />
-      
-    </>
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+      </Routes>
+    </BrowserRouter>
   );
 };
 
