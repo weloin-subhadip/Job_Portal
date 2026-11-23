@@ -2,6 +2,7 @@ import HeroSection from "../../components/layout/HeroSection";
 import CTASection from "../../components/layout/CTASection";
 import HowItWork from "../../components/common/HowItWork";
 import FeaturedJobs from "../../components/jobs/FeaturedJobs";
+import PopularCategories from "../../components/jobs/popularCategories";
 import React from "react";
 
 const Home = () => {
@@ -12,6 +13,7 @@ const Home = () => {
         subTitle="Discover thousands of opportunities and build your career."
       />
       <FeaturedJobs />
+      <PopularCategories />
       <HowItWork />
       <CTASection />
     </>
