@@ -10,4 +10,10 @@ export interface JobData {
   description: string;
   postedAt: string;
   category: string;
+
+  responsibilities: string[];
+  requirements: string[];
+  skills: string[];
+  qualifications: string[];
+  aboutCompany: string;
 }

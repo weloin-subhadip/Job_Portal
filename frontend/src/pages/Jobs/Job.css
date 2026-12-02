@@ -1,0 +1,378 @@
+
+/* =====================================
+   FIND JOBS PAGE
+===================================== */
+
+.find-jobs-page {
+  max-width: 1200px;
+  min-height: 80vh;
+  margin: 0 auto;
+  padding: 50px 24px 70px;
+}
+
+/* =====================================
+   PAGE HEADING
+===================================== */
+
+.jobs-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.jobs-heading h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 12px;
+}
+
+.jobs-heading p {
+  font-size: 16px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* =====================================
+   SEARCH SECTION
+===================================== */
+
+.jobs-search-section {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr;
+  gap: 15px;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+  margin-bottom: 25px;
+}
+
+.jobs-search-section input {
+  width: 100%;
+  min-width: 0;
+  padding: 14px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #334155;
+  background: #ffffff;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.jobs-search-section input::placeholder {
+  color: #94a3b8;
+}
+
+.jobs-search-section input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* =====================================
+   ADVANCED FILTERS
+===================================== */
+
+.advanced-filters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  margin-bottom: 35px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.filter-group select {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.filter-group select:focus {
+  border-color: #2563eb;
+}
+
+/* =====================================
+   RESULTS HEADING
+===================================== */
+
+.jobs-results-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.jobs-results-heading h2 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.jobs-results-heading p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* =====================================
+   SORTING
+===================================== */
+
+.sort-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sort-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  white-space: nowrap;
+}
+
+.sort-group select {
+  min-width: 190px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+}
+
+.sort-group select:focus {
+  border-color: #2563eb;
+}
+
+/* =====================================
+   CLEAR FILTER BUTTON
+===================================== */
+
+.filter-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin: -8px 0 22px;
+}
+
+.filter-actions button {
+  padding: 9px 16px;
+  border: 1px solid #2563eb;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-actions button:hover {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+/* =====================================
+   JOB CARDS GRID
+===================================== */
+
+.jobs-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* =====================================
+   NO JOBS FOUND
+===================================== */
+
+.no-jobs {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 50px 20px;
+  color: #64748b;
+  font-size: 16px;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+/* Tablets */
+
+@media (max-width: 992px) {
+  .find-jobs-page {
+    padding: 40px 20px 60px;
+  }
+
+  .advanced-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .jobs-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+  .find-jobs-page {
+    padding: 30px 16px 45px;
+  }
+
+  .jobs-heading {
+    margin-bottom: 25px;
+  }
+
+  .jobs-heading h1 {
+    font-size: 27px;
+  }
+
+  .jobs-heading p {
+    font-size: 14px;
+  }
+
+  .jobs-search-section {
+    grid-template-columns: 1fr;
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .jobs-search-section input {
+    padding: 13px;
+  }
+
+  .advanced-filters {
+    grid-template-columns: 1fr;
+    padding: 16px;
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .jobs-results-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .jobs-results-heading h2 {
+    font-size: 20px;
+  }
+
+  .sort-group {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sort-group select {
+    width: 100%;
+  }
+
+  .filter-actions {
+    margin-top: 0;
+  }
+
+  .jobs-list {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+
+/* Pagination Container */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+/* Pagination Buttons */
+.pagination button {
+  min-width: 42px;
+  height: 42px;
+  padding: 0 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Hover Effect */
+.pagination button:hover:not(:disabled) {
+  background-color: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+/* Active Page */
+.pagination button.active {
+  background-color: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+  font-weight: 600;
+}
+
+/* Disabled Buttons */
+.pagination button:disabled {
+  background-color: #f1f5f9;
+  color: #94a3b8;
+  border-color: #e2e8f0;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+  .pagination {
+    gap: 6px;
+    margin: 30px 0;
+  }
+
+  .pagination button {
+    min-width: 36px;
+    height: 36px;
+    padding: 0 9px;
+    font-size: 12px;
+  }
+}
+
+
