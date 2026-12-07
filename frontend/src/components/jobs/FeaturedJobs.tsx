@@ -2,7 +2,6 @@ import React from "react";
 import type { JobData } from "../../types/job";
 import JobCard from "./JobCard";
 
-import type { JobData } from "../types/job";
 
 export const jobs: JobData[] = [
   {

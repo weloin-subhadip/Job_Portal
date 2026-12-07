@@ -1,4 +1,5 @@
 import type { JobData } from "../../types/job";
+import { Link } from "react-router-dom";
 
 interface JobCardProps {
   data: JobData;
@@ -29,6 +30,10 @@ const JobCard = ({ data }: JobCardProps) => {
         <strong>{data.salary}</strong>
         <span>{data.postedAt}</span>
       </div>
+
+      <Link to={`/jobs/${data.id}`} className="view-details-btn">
+        View Details
+      </Link>
     </div>
   );
 };
